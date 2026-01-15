@@ -1,3 +1,4 @@
+import pytest
 from functions import add, subtract
 
 def test_add():
